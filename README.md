@@ -37,7 +37,7 @@ Permite recibir coordenadas desde dispositivos GPS o aplicaciones móviles, alma
 
 ## 📂 Estructura del proyecto
 
-
+```
 rastreo-laravel/
 │
 ├── 📁 app/
@@ -58,7 +58,7 @@ rastreo-laravel/
 ├── 📁 public/
 ├── .env
 └── README.md
-
+```
 
 ---
 
@@ -76,45 +76,75 @@ rastreo-laravel/
 1. Clonar el repositorio:
 ```bash
 git clone https://github.com/tuusuario/rastreo-laravel.git
+```
 Acceder al proyecto:
+```
 cd rastreo-laravel
+```
 Instalar dependencias:
+```
 composer install
+```
 Configurar entorno:
+```
 cp .env.example .env
+```
 Generar clave:
+```
 php artisan key:generate
 Configurar base de datos en .env
+```
 Ejecutar migraciones:
+```
 php artisan migrate
-▶️ Ejecución
+```
+---
+
+## ▶️ Ejecución
+```
 php artisan serve
-
+```
 Abrir en navegador:
-
+```
 http://127.0.0.1:8000
-💡 Funcionamiento
+```
+---
+
+## 💡 Funcionamiento
 
 El sistema permite:
 
-📡 Recibir coordenadas GPS
-💾 Almacenar ubicaciones en la base de datos
-🗺️ Mostrar posiciones en un mapa interactivo
-📊 Consultar historial de movimientos
-🎨 Interfaz
-Panel de control moderno
-Mapa interactivo en tiempo real
-Diseño responsivo
-📈 Mejoras futuras
-📱 Aplicación móvil
-🔔 Notificaciones en tiempo real
-📊 Dashboard analítico
-☁️ Despliegue en la nube
-🤖 Predicción de rutas
-⚠️ Nota
+- 📡 Recibir coordenadas GPS
+- 💾 Almacenar ubicaciones en la base de datos
+- 🗺️ Mostrar posiciones en un mapa interactivo
+- 📊 Consultar historial de movimientos
+
+---
+
+## 🎨 Interfaz
+
+- Panel de control moderno
+- Mapa interactivo en tiempo real
+- Diseño responsivo
+
+---
+
+## 📈 Mejoras futuras
+
+- 📱 Aplicación móvil
+- 🔔 Notificaciones en tiempo real
+- 📊 Dashboard analítico
+- ☁️ Despliegue en la nube
+- 🤖 Predicción de rutas
+
+---
+
+## ⚠️ Nota
 
 Este sistema puede integrarse con dispositivos GPS reales o utilizar datos simulados para pruebas.
 
-👨‍💻 Autor
+---
 
-Desarrollado por Isai Reyes Peña
+## 👨‍💻 Autor
+
+Desarrollado por **Isai Reyes Peña**
